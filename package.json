@@ -1,0 +1,6 @@
+{
+  "name": "landscape-cost-estimator-complete",
+  "private": true,
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}
