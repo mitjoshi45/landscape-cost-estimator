@@ -11,7 +11,7 @@ run_worker_first = true
 [[d1_databases]]
 binding = "DB"
 database_name = "landscape-blog-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "4ac0ef22-cd36-4809-909a-bb3b86151079"
 migrations_dir = "migrations"
 
 [[r2_buckets]]
